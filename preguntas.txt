@@ -1,0 +1,4 @@
+Qué es Github?
+R: Github es una nube o plataforma en la que los usuarios pueden subir sus codigos y diferentes versiones de este
+Qué es Git?
+R: Git es un programa para control de versiones, con git podemos subir distintas versiones de nuestro codigo a Github
